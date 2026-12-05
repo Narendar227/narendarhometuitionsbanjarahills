@@ -178,7 +178,7 @@ export function JoinTutorForm() {
           <input id="boards" name="boards" required placeholder="e.g. CBSE, ICSE, State Board" className={fieldClass} />
         </Field>
         <Field label="Preferred Teaching Areas" htmlFor="areas">
-          <input id="areas" name="areas" required placeholder="e.g. Bandlaguda Jagir, Ayyappa Society" className={fieldClass} />
+          <input id="areas" name="areas" required placeholder="e.g. Banjara Hills, Ayyappa Society" className={fieldClass} />
         </Field>
         <Field label="Languages Known" htmlFor="languages">
           <input id="languages" name="languages" required placeholder="e.g. English, Hindi, Telugu" className={fieldClass} />

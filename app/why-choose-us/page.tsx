@@ -6,7 +6,7 @@ import { WhyChooseUs } from '@/components/site/why-choose-us'
 export const metadata: Metadata = {
   title: 'Why Choose Us',
   description:
-    'Discover why parents trust Narendar Home Tuitions Bandlaguda Jagir — experienced verified tutors, one-to-one learning, flexible timings and affordable fees.',
+    'Discover why parents trust Narendar Home Tuitions Banjara Hills — experienced verified tutors, one-to-one learning, flexible timings and affordable fees.',
 }
 
 export default function WhyChooseUsPage() {
@@ -14,7 +14,7 @@ export default function WhyChooseUsPage() {
     <PageShell>
       <PageHero
         eyebrow="Why Choose Us"
-        title="Why parents trust Narendar Home Tuitions Bandlaguda Jagir"
+        title="Why parents trust Narendar Home Tuitions Banjara Hills"
         description="We combine great tutors with a proven learning system designed to deliver real, measurable results."
         breadcrumbItems={[{ label: 'Why Choose Us' }]}
       />

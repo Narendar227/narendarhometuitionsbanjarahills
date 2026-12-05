@@ -41,7 +41,7 @@ export function WhyChooseUs() {
       <div className="mx-auto max-w-7xl px-4 md:px-6">
         <SectionHeading
           eyebrow="Why Choose Us"
-          title="Why parents in Bandlaguda Jagir trust us"
+          title="Why parents in Banjara Hills trust us"
           description="We go beyond tutoring — we build confident, independent learners with a support system parents can rely on."
         />
 

@@ -6,7 +6,7 @@ import { About } from '@/components/site/about'
 export const metadata: Metadata = {
   title: 'About Us',
   description:
-    'Learn about Narendar Home Tuitions Bandlaguda Jagir — a trusted home tuition service in Hyderabad connecting families with experienced, verified tutors.',
+    'Learn about Narendar Home Tuitions Banjara Hills — a trusted home tuition service in Hyderabad connecting families with experienced, verified tutors.',
 }
 
 export default function AboutPage() {
@@ -14,7 +14,7 @@ export default function AboutPage() {
     <PageShell>
       <PageHero
         eyebrow="About"
-        title="About Narendar Home Tuitions Bandlaguda Jagir"
+        title="About Narendar Home Tuitions Banjara Hills"
         description="Dedicated to helping every student reach their full academic potential with experienced, verified home tutors."
         breadcrumbItems={[{ label: 'About Us' }]}
       />

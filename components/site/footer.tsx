@@ -22,11 +22,11 @@ const SERVICES = [
 ]
 
 const AREAS = [
-  'Bandlaguda Jagir',
+  'Banjara Hills',
   'Ayyappa Society',
   'Kavuri Hills',
   'HITEC City',
-  'Kondapur',
+  'Banjara Hills',
   'Jubilee Hills',
 ]
 
@@ -46,7 +46,7 @@ export function Footer() {
               />
             </span>
             <p className="max-w-xs text-sm leading-relaxed text-brand-foreground/75">
-              A Bandlaguda Jagir-focused home tuition enquiry service helping families find thoughtful academic support near home.
+              A Banjara Hills-focused home tuition enquiry service helping families find thoughtful academic support near home.
             </p>
             <p className="font-serif text-lg font-semibold text-gold">Learn Today, Lead Tomorrow</p>
           </div>
@@ -121,7 +121,7 @@ export function Footer() {
 
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-brand-foreground/15 pt-6 sm:flex-row">
           <p className="text-sm text-brand-foreground/70">
-            Copyright © 2026 Narendar Home Tuitions Bandlaguda Jagir. All Rights Reserved.
+            Copyright © 2026 Narendar Home Tuitions Banjara Hills. All Rights Reserved.
           </p>
           <div className="flex items-center gap-5 text-sm text-brand-foreground/70">
             <Link href="/" className="transition-colors hover:text-gold">

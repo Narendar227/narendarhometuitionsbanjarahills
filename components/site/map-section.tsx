@@ -12,8 +12,8 @@ export function MapSection() {
                 <MapPin className="size-5" />
               </span>
               <div>
-                <p className="text-sm font-semibold text-brand">Find us near Bandlaguda Jagir, Hyderabad</p>
-                <p className="text-xs text-muted-foreground">Location: 992H+R5 Bandlaguda Jagir, Telangana</p>
+                <p className="text-sm font-semibold text-brand">Find us near Banjara Hills, Hyderabad</p>
+                <p className="text-xs text-muted-foreground">Location: CCFV+HH Hyderabad, Telangana</p>
               </div>
             </div>
             <a
@@ -28,8 +28,8 @@ export function MapSection() {
           </div>
           <div className="aspect-[16/9] w-full sm:aspect-[21/9]">
             <iframe
-              title="Map showing C9XV+94 Hyderabad, Telangana"
-              src="https://www.google.com/maps?q=992H%2BR5+Bandlaguda+Jagir,+Telangana&output=embed"
+              title="Map showing CCFV+HH Hyderabad, Telangana"
+              src="https://www.google.com/maps?q=CCFV%2BHH+Hyderabad,+Telangana&output=embed"
               className="h-full w-full border-0"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
