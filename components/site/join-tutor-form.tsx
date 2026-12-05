@@ -142,49 +142,6 @@ export function JoinTutorForm() {
       onSubmit={handleSubmit}
       className="rounded-3xl border border-border bg-card p-6 shadow-sm sm:p-8"
     >
-      <div className="mb-6 flex flex-col gap-3 rounded-2xl border border-border bg-secondary/50 p-5 sm:flex-row sm:items-center sm:justify-between">
-        <div className="flex items-start gap-3">
-          <span className="inline-flex size-10 shrink-0 items-center justify-center rounded-full bg-brand/10 text-brand">
-            <MessageCircle className="size-5" />
-          </span>
-          <div>
-            <p className="text-sm font-semibold text-brand">Follow Narendar Home Tuitions on WhatsApp</p>
-            <p className="text-xs leading-relaxed text-muted-foreground">
-              Join our community and follow our channel to get the latest tuition updates and openings.
-            </p>
-          </div>
-        </div>
-        <div className="flex flex-col gap-2 sm:flex-row">
-          <Button
-            render={
-              <a
-                href="https://chat.whatsapp.com/J4u4XuzhrlD9ZqP1AeCd9h"
-                target="_blank"
-                rel="noopener noreferrer"
-              />
-            }
-            className="h-11 shrink-0 gap-2 rounded-full bg-brand px-6 text-sm font-semibold text-brand-foreground hover:bg-brand/90"
-          >
-            <MessageCircle className="size-4" />
-            Join Community
-          </Button>
-          <Button
-            render={
-              <a
-                href="https://whatsapp.com/channel/0029VbDBlOP2f3ETA9ECrP2V"
-                target="_blank"
-                rel="noopener noreferrer"
-              />
-            }
-            variant="outline"
-            className="h-11 shrink-0 gap-2 rounded-full border-brand/25 px-6 text-sm font-semibold text-brand hover:bg-secondary"
-          >
-            <MessageCircle className="size-4" />
-            Follow Channel
-          </Button>
-        </div>
-      </div>
-
       <div className="grid gap-5 sm:grid-cols-2">
         <Field label="Full Name" htmlFor="fullName">
           <input id="fullName" name="fullName" required placeholder="Your full name" className={fieldClass} />
@@ -221,7 +178,7 @@ export function JoinTutorForm() {
           <input id="boards" name="boards" required placeholder="e.g. CBSE, ICSE, State Board" className={fieldClass} />
         </Field>
         <Field label="Preferred Teaching Areas" htmlFor="areas">
-          <input id="areas" name="areas" required placeholder="e.g. Banjara Hills, Ayyappa Society" className={fieldClass} />
+          <input id="areas" name="areas" required placeholder="e.g. Bandlaguda Jagir, Ayyappa Society" className={fieldClass} />
         </Field>
         <Field label="Languages Known" htmlFor="languages">
           <input id="languages" name="languages" required placeholder="e.g. English, Hindi, Telugu" className={fieldClass} />

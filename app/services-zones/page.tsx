@@ -6,7 +6,7 @@ import { Areas } from '@/components/site/areas'
 export const metadata: Metadata = {
   title: 'Service Zones | Narendar Home Tuitions',
   description:
-    'Explore all Banjara Hills service zones of Narendar Home Tuitions across Banjara Hills, Hyderabad. Find home tutoring services in your neighborhood.',
+    'Explore all Bandlaguda Jagir service zones of Narendar Home Tuitions across Bandlaguda Jagir, Hyderabad. Find home tutoring services in your neighborhood.',
   keywords: [
     'service zones',
     'coverage areas',
@@ -22,7 +22,7 @@ export default function ServiceZonesPage() {
       <PageHero
         eyebrow="Service Zones"
         title="Our Coverage Areas"
-        description="We are proud to serve nearby Banjara Hills localities across Banjara Hills, Hyderabad. Our certified tutors are available in your area to provide premium home tuition services."
+        description="We are proud to serve nearby Bandlaguda Jagir localities across Bandlaguda Jagir, Hyderabad. Our certified tutors are available in your area to provide premium home tuition services."
         breadcrumbItems={[
           { label: 'Services', href: '/services' },
           { label: 'Service Zones' },

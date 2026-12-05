@@ -27,9 +27,8 @@ export function Hero() {
           <ScrollReveal delay={80}>
             <h1 className="font-serif text-4xl font-semibold leading-[1.08] text-balance text-brand sm:text-5xl lg:text-6xl">
               Narendar Home Tuitions{' '}
-              {' '}
               <span className="relative whitespace-nowrap text-brand">
-                Banjara Hills
+                Bandlaguda Jagir
                 <span
                   className="absolute -bottom-1 left-0 h-3 w-full rounded-full bg-gold/40"
                   aria-hidden="true"
@@ -40,7 +39,7 @@ export function Hero() {
 
           <ScrollReveal delay={160}>
             <p className="max-w-xl text-lg leading-relaxed text-pretty text-muted-foreground">
-              Thoughtful one-to-one home tuition support for school students across Banjara Hills, with enquiries welcomed for core subjects and CBSE, ICSE and State Board learning needs.
+              Thoughtful one-to-one home tuition support for school students across Bandlaguda Jagir, with enquiries welcomed for core subjects and CBSE, ICSE and State Board learning needs.
             </p>
           </ScrollReveal>
 
@@ -76,7 +75,7 @@ export function Hero() {
           <div className="relative mx-auto max-w-lg">
             <div className="overflow-hidden rounded-[2rem] border border-border bg-card shadow-2xl shadow-brand/10">
               <Image
-                src="/images/banjarahills-hero-tutor.png"
+                src="/images/hero-tutor.png"
                 alt="An experienced home tutor teaching a student one-to-one"
                 width={720}
                 height={720}

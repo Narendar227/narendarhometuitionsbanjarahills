@@ -4,7 +4,7 @@ import { ScrollReveal } from './scroll-reveal'
 import { SectionHeading } from './section-heading'
 
 const STATS = [
-  { icon: MapPin, value: 'Banjara Hills', label: 'Primary area' },
+  { icon: MapPin, value: 'Bandlaguda Jagir', label: 'Primary area' },
   { icon: Users, value: '1:1', label: 'Learning format' },
   { icon: GraduationCap, value: 'All', label: 'Core school boards' },
   { icon: HeartHandshake, value: 'Enquiry', label: 'Tutor matching' },
@@ -17,7 +17,7 @@ export function About() {
         <ScrollReveal className="relative order-2 lg:order-1">
           <div className="overflow-hidden rounded-[2rem] border border-border shadow-xl shadow-brand/5">
             <Image
-              src="/images/banjarahills-learning.png"
+              src="/images/about-learning.png"
               alt="Personalized one-to-one home tutoring at a student's home"
               width={720}
               height={640}
@@ -38,7 +38,7 @@ export function About() {
           />
           <ScrollReveal delay={80} className="flex flex-col gap-4 text-base leading-relaxed text-muted-foreground">
             <p>
-              Narendar Home Tuitions supports families looking for one-to-one home tuition in Banjara Hills, Hyderabad. We focus on thoughtful matching and quality learning through
+              Narendar Home Tuitions supports families looking for one-to-one home tuition in Bandlaguda Jagir, Hyderabad. We focus on thoughtful matching and quality learning through
               one-to-one personalized learning with highly qualified and experienced tutors who understand
               each student's unique learning style and academic needs.
             </p>

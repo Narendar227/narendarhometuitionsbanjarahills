@@ -5,12 +5,12 @@ import { ScrollReveal } from './scroll-reveal'
 import { SectionHeading } from './section-heading'
 
 const AREAS = [
-  'Banjara Hills',
+  'Bandlaguda Jagir',
   'Ayyappa Society',
   'Kavuri Hills',
   'HITEC City',
   'Jubilee Hills',
-  'Banjara Hills',
+  'Kondapur',
   'Kothaguda',
   'Khanamet',
   'Guttala Begumpet',
@@ -31,10 +31,10 @@ export function Areas({ isHomepage = true }: { isHomepage?: boolean }) {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="Service Zones"
-          title={isHomepage ? 'Home tuition around Banjara Hills' : 'Banjara Hills service zones'}
+          title={isHomepage ? 'Home tuition around Bandlaguda Jagir' : 'Bandlaguda Jagir service zones'}
           description={isHomepage 
-            ? 'Explore home tuition enquiries across Banjara Hills, Financial District and nearby west Hyderabad localities. Select your area to share the student’s class, subject and schedule.'
-            : 'Our Banjara Hills-focused service zones include Banjara Hills, Financial District, Nanakramguda, Ayyappa Society, Khajaguda and nearby localities. Contact us to confirm current tutor coverage for your address.'
+            ? 'Explore home tuition enquiries across Bandlaguda Jagir and nearby west Hyderabad localities. Select your area to share the student’s class, subject and schedule.'
+            : 'Our Bandlaguda Jagir-focused service zones include Ayyappa Society, Kavuri Hills, HITEC City, Kondapur and nearby localities. Contact us to confirm current tutor coverage for your address.'
           }
           className="mx-auto"
         />

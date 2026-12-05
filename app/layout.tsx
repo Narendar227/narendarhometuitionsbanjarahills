@@ -20,23 +20,24 @@ const siteUrl = 'https://narendarhometuitions.com'
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: 'Narendar Home Tuitions Banjara Hills | Home Tutors in Banjara Hills Hyderabad',
-    template: '%s | Narendar Home Tuitions Banjara Hills',
+    default: 'Narendar Home Tuitions Bandlaguda Jagir | Home Tutors in Bandlaguda Jagir Hyderabad',
+    template: '%s | Narendar Home Tuitions Bandlaguda Jagir',
   },
   description:
-    'Narendar Home Tuitions Banjara Hills helps families enquire about one-to-one home tuition in Banjara Hills, Hyderabad for school classes, core subjects and CBSE, ICSE or State Board learning needs.',
+    'Narendar Home Tuitions Bandlaguda Jagir helps families enquire about one-to-one home tuition in Bandlaguda Jagir, Hyderabad for school classes, core subjects and CBSE, ICSE or State Board learning needs.',
   keywords: [
     'home tuition Hyderabad',
-    'home tutors Banjara Hills',
-    'home tuition Banjara Hills',
+    'home tutors Bandlaguda Jagir',
+    'home tuition Bandlaguda Jagir',
     'private tutors Hyderabad',
     'CBSE tuition Hyderabad',
     'ICSE home tuition Hyderabad',
-    'home tuition near Ayyappa Society',
-    'one on one tutoring Banjara Hills',
-    'Narendar Home Tuitions Banjara Hills',
-    'home tutoring HITEC City',
-    'tutors near Kavuri Hills',
+    'home tuition teachers Bandlaguda Jagir',
+    'one on one tutoring Bandlaguda Jagir',
+    'Narendar Home Tuitions Bandlaguda Jagir',
+    'Maths tutors Bandlaguda Jagir',
+    'Science tutors Bandlaguda Jagir',
+    'English tutors Bandlaguda Jagir',
   ],
   authors: [{ name: 'Narendar Home Tuitions' }],
   creator: 'Narendar Home Tuitions',
@@ -48,9 +49,9 @@ export const metadata: Metadata = {
     locale: 'en_IN',
     url: siteUrl,
     siteName: 'Narendar Home Tuitions',
-    title: 'Narendar Home Tuitions Banjara Hills | Home Tutors in Banjara Hills Hyderabad',
+    title: 'Narendar Home Tuitions Bandlaguda Jagir | Home Tutors in Bandlaguda Jagir Hyderabad',
     description:
-      'Expert, certified home tutors for all classes, subjects and boards in Banjara Hills, Hyderabad areas. Personalized learning with experienced tutors. Learn Today, Lead Tomorrow.',
+      'Expert, certified home tutors for all classes, subjects and boards in Bandlaguda Jagir, Hyderabad areas. Personalized learning with experienced tutors. Learn Today, Lead Tomorrow.',
     images: [
       {
         url: '/images/narendar-logo.png',
@@ -62,9 +63,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Narendar Home Tuitions Banjara Hills | Home Tutors in Banjara Hills Hyderabad',
+    title: 'Narendar Home Tuitions Bandlaguda Jagir | Home Tutors in Bandlaguda Jagir Hyderabad',
     description:
-      'Expert home tutors for all classes, subjects and boards in Banjara Hills, Hyderabad areas.',
+      'Expert home tutors for all classes, subjects and boards in Bandlaguda Jagir, Hyderabad areas.',
     images: ['/images/narendar-logo.png'],
   },
   robots: {
@@ -88,23 +89,24 @@ const jsonLd = {
   name: 'Narendar Home Tuitions',
   image: `${siteUrl}/images/narendar-logo.png`,
   url: siteUrl,
-  telephone: '+91-6302267422',
+  telephone: '+91-6304079622',
   slogan: 'Learn Today, Lead Tomorrow',
   description:
-    'Home tuition enquiries for families in Banjara Hills, Hyderabad, including nearby west Hyderabad localities.',
+    'Home tuition enquiries for families in Bandlaguda Jagir, Hyderabad, including nearby west Hyderabad localities.',
   address: {
     '@type': 'PostalAddress',
-    streetAddress: 'Banjara Hills, Hyderabad',
+    streetAddress: 'Bandlaguda Jagir, Hyderabad',
     addressLocality: 'Hyderabad',
     addressRegion: 'Telangana',
     postalCode: '500001',
     addressCountry: 'IN',
   },
   areaServed: [
-    'Banjara Hills',
+    'Bandlaguda Jagir',
     'Ayyappa Society',
     'Kavuri Hills',
     'HITEC City',
+    'Kondapur',
     'Kothaguda',
     'Khanamet',
     'Guttala Begumpet',

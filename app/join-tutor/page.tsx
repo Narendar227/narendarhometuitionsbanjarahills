@@ -6,7 +6,7 @@ import { JoinTutorForm } from '@/components/site/join-tutor-form'
 export const metadata: Metadata = {
   title: 'Join as Tutor',
   description:
-    'Register as a home tutor with Narendar Home Tuitions Banjara Hills. Share your qualifications and experience to get matched with students near you.',
+    'Register as a home tutor with Narendar Home Tuitions Bandlaguda Jagir. Share your qualifications and experience to get matched with students near you.',
 }
 
 export default function JoinTutorPage() {

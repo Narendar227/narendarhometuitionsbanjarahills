@@ -6,7 +6,7 @@ import { Testimonials } from '@/components/site/testimonials'
 export const metadata: Metadata = {
   title: 'Testimonials',
   description:
-    'Read real feedback from families whose children learn with Narendar Home Tuitions Banjara Hills.',
+    'Read real feedback from families whose children learn with Narendar Home Tuitions Bandlaguda Jagir.',
 }
 
 export default function TestimonialsPage() {
@@ -15,7 +15,7 @@ export default function TestimonialsPage() {
       <PageHero
         eyebrow="Testimonials"
         title="What parents say about us"
-        description="Real feedback from families whose children learn with Narendar Home Tuitions Banjara Hills."
+        description="Real feedback from families whose children learn with Narendar Home Tuitions Bandlaguda Jagir."
         breadcrumbItems={[{ label: 'Testimonials' }]}
       />
       <Testimonials />

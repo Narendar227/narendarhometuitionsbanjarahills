@@ -42,7 +42,7 @@ export function JoinParentForm() {
     const get = (name: string) => (data.get(name) as string)?.trim() || '—'
 
     const message = [
-      '*New Parent Enquiry — Narendar Home Tuitions Banjara Hills*',
+      '*New Parent Enquiry — Narendar Home Tuitions Bandlaguda Jagir*',
       '',
       `Parent Name: ${get('parentName')}`,
       `Mobile: ${get('mobile')}`,
@@ -130,7 +130,7 @@ export function JoinParentForm() {
           </select>
         </Field>
         <Field label="Locality" htmlFor="locality">
-          <input id="locality" name="locality" required placeholder="e.g. Banjara Hills, Ayyappa Society" className={fieldClass} />
+          <input id="locality" name="locality" required placeholder="e.g. Bandlaguda Jagir, Ayyappa Society" className={fieldClass} />
         </Field>
         <Field label="Home Address" htmlFor="address" full>
           <textarea id="address" name="address" required rows={2} placeholder="Full home address" className={`${fieldClass} resize-none`} />
